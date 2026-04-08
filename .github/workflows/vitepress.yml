@@ -4,8 +4,8 @@ on:
   push:
     branches:
       - main
-  schedule:
-    - cron: '0 5 * * *'  # 6 AM CET (5 AM UTC during winter, 4 AM UTC during summer)
+  #schedule:
+  #  - cron: '0 5 * * *'  # 6 AM CET (5 AM UTC during winter, 4 AM UTC during summer)
   workflow_dispatch:
 
 permissions:
